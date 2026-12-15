@@ -1,0 +1,40 @@
+{
+  "attribution": "© OpenStreetMap contributors, ODbL. Coordinates are facility map points; vehicles, road access nodes and hospital capacity are simulated.",
+  "facilities": [
+    {
+      "id": "pims",
+      "kind": "hospital",
+      "name": "Pakistan Institute of Medical Sciences, Islamabad",
+      "lat": 33.70227,
+      "lon": 73.05253,
+      "source": "https://www.openstreetmap.org/way/22328601"
+    },
+    {
+      "id": "holy-family",
+      "kind": "hospital",
+      "name": "Holy Family Hospital emergency department, Rawalpindi",
+      "lat": 33.64154,
+      "lon": 73.05793,
+      "source": "https://www.openstreetmap.org/node/4666195507"
+    },
+    {
+      "id": "cares-capital",
+      "kind": "station",
+      "name": "CARES-1122 at Capital Hospital, Islamabad",
+      "lat": 33.71663,
+      "lon": 73.08,
+      "source": "https://www.openstreetmap.org/way/23635809",
+      "service_source": "https://www.mci.gov.pk/Welcome/dir/2",
+      "note": "Capital Hospital campus point used for the CARES base."
+    },
+    {
+      "id": "rescue-murree",
+      "kind": "station",
+      "name": "Rescue 15, Murree Road, Rawalpindi",
+      "lat": 33.60575,
+      "lon": 73.06529,
+      "source": "https://www.openstreetmap.org/way/498809441",
+      "note": "Mapped facility point used as a simulated dispatch base."
+    }
+  ]
+}
